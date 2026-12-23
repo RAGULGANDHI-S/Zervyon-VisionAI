@@ -1,5 +1,3 @@
-# Zervyon-VisionAI
-AI-powered organic waste detection and classification using YOLO11 for intelligent and automated waste segregation in the ZERVYON project.
 # 🌱 Zervyon VisionAI
 
 ### AI-Powered Organic Waste Detection and Classification using YOLO11
