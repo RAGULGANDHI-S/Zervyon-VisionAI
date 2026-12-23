@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['BIODEGRADABLE', 'CARDBOARD', 'GLASS', 'METAL', 'PAPER', 'PLASTIC']
+
+roboflow:
+  workspace: ragul-gandhi-s
+  project: garbage-detection-634dl-dbpjc
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ragul-gandhi-s/garbage-detection-634dl-dbpjc/dataset/1
